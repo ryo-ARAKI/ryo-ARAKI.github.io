@@ -24,11 +24,12 @@ author_profile: true
   [arXiv 2605.11843](https://arxiv.org/abs/2605.11843)
 - Harumichi Mochizuki, **ARAKI Ryo**, Tomohiro Nimura, and Takahiro Tsukahara \
   "Time estimation of scalar diffusion in homogeneous isotropic turbulence using deep learning"
-- Kotaro Minamio, Kosuke Nakagawa, **ARAKI Ryo**, Takahiro Ishida, Takahiro Tsukahara \
-  "DNS study on the roughness wavelength selectivity of crossflow vortex transition due to distributed surface roughness"
 
 ## Published
 
+- Kotaro Minamio, Kosuke Nakagawa, **ARAKI Ryo**, Takahiro Ishida, Takahiro Tsukahara \
+  "DNS study on the roughness wavelength selectivity of crossflow vortex transition due to distributed surface roughness" \
+  [_International Journal of Heat and Fluid Flow_ **121**, Part 3, 110632 (2026)](https://doi.org/10.1016/j.ijheatfluidflow.2026.110632) (Open Access)
 - Ryo Koshikawa, **ARAKI Ryo**, Qiong Liu, Kai Fukami \
   "Convolutional causal learning for aerodynamic flows" \
   [_Journal of Fluid Mechanics_, **1037**, A6 (2026)](https://doi.org/10.1017/jfm.2026.11699) (17 pages) (Open Access); [arXiv 2601.19104](https://arxiv.org/abs/2601.19104)
@@ -43,7 +44,7 @@ author_profile: true
   [_Physical Review Fluids_ **10**, 044603 (2025)](https://doi.org/10.1103/PhysRevFluids.10.044603) (21 pages); [HAL 04967602](https://hal.science/hal-04967602)
 - Shunsuke Someya, **ARAKI Ryo**, and Takahiro Tsukahara \
   "CNN for scalar-source distance estimation in grid-generated turbulence" \
-  [_Applied Thermal Engineering_ **258**, 124516 (2024)](https://doi.org/10.1016/j.applthermaleng.2024.124516) (16 pages) (Open Access)
+  [_Applied Thermal Engineering_ **258**, 124516 (2025)](https://doi.org/10.1016/j.applthermaleng.2024.124516) (16 pages) (Open Access)
 - **ARAKI Ryo**, Alberto Vela-Martín, and Adrián Lozano-Durán \
   "Forgetfulness of turbulent energy cascade associated with different mechanisms" \
   [_Journal of Physics: Conference Series_ **2753**, 012001 (2024)](https://dx.doi.org/10.1088/1742-6596/2753/1/012001) (12 pages) (Open Access)
