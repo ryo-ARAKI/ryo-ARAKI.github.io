@@ -7,8 +7,19 @@ author_profile: true
 
 {% include base_path %}
 
+This list includes presentations for which I was the presenter or corresponding author.
+For the full list, see my [researchmap](https://researchmap.jp/araki.ryo).
+
 ## Seminars
 
+- **ARAKI Ryo** \
+  "Information-theoretic picture of turbulence: mechanism and modelling" \
+  Seminar at Dr.-Ing. Alexander Stroh's group, Karlsruher Institut für Technologie \
+  Karlsruhe, Germany, 6 August 2026
+- **ARAKI Ryo** \
+  "Scaling and the Second Law of Fluctuating Navier-Stokes Turbulence" \
+  Seminar at Prof. Dr. Michael Wilczek's group, Universität Bayreuth \
+  Bayreuth, Germany, 4 August 2026
 - **ARAKI Ryo** \
   "Information-theoretic picture of turbulence with 'dual causality' concept" \
   Fluid Mechanics Seminar Series at Tohoku Aero, Tohoku University, February 26 2026
@@ -27,9 +38,14 @@ author_profile: true
 
 ## Oral Presentations
 
-List of presentations in which I am the presenter or the corresponding author.
-For the full list, see my [researchmap](https://researchmap.jp/araki.ryo).
-
+- **ARAKI Ryo** \
+  "Vendor-neutral direct numerical simulation of fluctuating turbulence" \
+  [JuliaCon Local Tokyo 2026](https://juliacon.org/local/tokyo2026/) \
+  The University of Tokyo, Kashiwa, Japan, 4-5 December 2026
+- Takeru Hashimoto, Takahiro Tsukahara, **ARAKI Ryo** (corresponding author) \
+  "A data-driven SGS model that preserves information based on the local equilibrium hypothesis" \
+  [14th International Symposium on Turbulence and Shear Flow Phenomena (TSFP14)](https://tsfp14.org/) \
+  Heidelberg Congress Center, Heidelberg, Germany, 28-31 July 2026
 - **ARAKI Ryo** \
   "Information-theoretic picture of turbulence: cascade and spontaneous stochasticity" \
   JST CREST open workshop "Mathematical Foundations and Applications of Fluid Mechanics" \
@@ -47,7 +63,7 @@ For the full list, see my [researchmap](https://researchmap.jp/araki.ryo).
 - **ARAKI Ryo** \
   "Energy and information transfer mechanisms in developed turbulence" \
   [2nd European Fluid Dynamics Conference (EFDC2)](https://www.efdc2.com/) \
-  University College Dublin, Dublin, Ireland, 26-29 September 2025 \
+  University College Dublin, Dublin, Ireland, 26-29 August 2025 \
   **Mini-symposium keynote**
 - **ARAKI Ryo**, Alberto Vela-Martín, and Adrián Lozano-Durán \
   "Information-theoretic description of the "forgetful" energy cascade" \
@@ -101,6 +117,10 @@ For the full list, see my [researchmap](https://researchmap.jp/araki.ryo).
 ## Poster Presentations
 
 - **ARAKI Ryo** \
+  "Causality-decomposition-based data-driven equation identification method" \
+  [JuliaCon Local Tokyo 2026](https://juliacon.org/local/tokyo2026/) \
+  The University of Tokyo, Kashiwa, Japan, 4-5 December 2026
+- **ARAKI Ryo** \
   "Information transfer and its mechanism in turbulence" \
   [CISM-EUROMECH Advanced Course on "Instabilities in Turbulence"](https://cism.it/en/activities/courses/C2501/) \
   CISM, Udine, Italy, 7-11 April 2025
@@ -115,7 +135,7 @@ For the full list, see my [researchmap](https://researchmap.jp/araki.ryo).
 
 ## 日本語での発表
 
-自身が発表者 or 責任著者である発表のみ記載しています．
+自身が発表者または責任著者である発表のみ記載しています．
 全発表リストは[researchmap](https://researchmap.jp/araki.ryo)を参照してください．
 
 ### セミナー
@@ -127,6 +147,52 @@ For the full list, see my [researchmap](https://researchmap.jp/araki.ryo).
 
 #### 口頭発表
 
+- 橋本 丈瑠，塚原 隆裕，**荒木 亮**（責任著者） \
+  「因果情報分解を用いたデータ駆動方程式同定手法の提案」 \
+  [第40回数値流体力学シンポジウム](https://www2.nagare.or.jp/cfd/cfd40/) \
+  タワーホール船堀，2026年12月17日
+- 飯山 爽音，塚原 隆裕，**荒木 亮**（責任著者） \
+  「三波相互作用のtriad位相整列と乱流の階層的カオス同期」 \
+  [第40回数値流体力学シンポジウム](https://www2.nagare.or.jp/cfd/cfd40/) \
+  タワーホール船堀，2026年12月16日
+- **荒木 亮** \
+  「ゆらぐ乱流中の誤差逆伝播と情報熱力学第二法則」 \
+  JSTさきがけ「未来数理科学」第5回領域会議，2026年11月27日
+- **荒木 亮**，田之上 智宏 \
+  「ゆらぐ乱流における誤差成長の情報熱力学描像」 \
+  [日本流体力学会 年会 2026](https://www2.nagare.or.jp/nenkai2026/) \
+  信州大学 長野（工学）キャンパス，2026年9月25日
+- 橋本 丈瑠，田之上 智宏，**荒木 亮**（責任著者） \
+  「2次元乱流の情報熱力学描像の確立に向けたゆらぐ流体の直接数値計算」 \
+  [日本流体力学会 年会 2026](https://www2.nagare.or.jp/nenkai2026/) \
+  信州大学 長野（工学）キャンパス，2026年9月24日
+- 橋本 丈瑠（責任著者：**荒木 亮**） \
+  「ゆらぐ2次元乱流の統計的性質と情報の流れ」 \
+  流体数理の新展開：情報・因果・自発的確率性 \
+  京都，2026年9月4日
+- **荒木 亮** \
+  「自発的確率性と乱流中の誤差逆伝播」 \
+  流体数理の新展開：情報・因果・自発的確率性 \
+  京都，2026年9月3日 \
+  **招待講演**
+- **荒木 亮**，橋本 丈瑠，田之上 智宏 \
+  「2次元ゆらぐ乱流のスケーリング則」 \
+  RIMS共同研究（公開型）「乱流の非局所性」 \
+  京都大学数理解析研究所，2026年7月24日
+- **荒木 亮** \
+  「2次元ゆらぐ乱流の直接数値計算」 \
+  JSTさきがけ「未来数理科学」第4回領域会議，2026年6月25日
+- 橋本 丈瑠，塚原 隆裕，**荒木 亮**（責任著者） \
+  「因果分解に基づいたデータ駆動方程式推定」 \
+  第42回乱流制御研究会，2026年6月16日
+- 橋本 丈瑠，塚原 隆裕，**荒木 亮**（責任著者） \
+  「情報を保存する乱流モデル：チャネル乱流への適用」 \
+  第29回応用力学シンポジウム/第68回理論応用力学講演会 \
+  東京大学 柏キャンパス，2026年5月16日
+- 橋本 丈瑠，田之上 智宏，**荒木 亮**（責任著者） \
+  「熱力学と整合する2次元乱流のゆらぐ格子ボルツマン法による直接数値計算」 \
+  [第39回数値流体力学シンポジウム](https://www2.nagare.or.jp/cfd/cfd39/) \
+  北九州国際会議場，2025年12月16日
 - **荒木 亮** \
   「乱流の自発的確率性と情報理論的描像」 \
   JSTさきがけ「未来数理科学」第3回領域会議，2025年11月26日
@@ -134,6 +200,18 @@ For the full list, see my [researchmap](https://researchmap.jp/araki.ryo).
   「乱流の情報理論描像とエネルギカスケード 」 \
   [日本流体力学会 年会 2025](https://www2.nagare.or.jp/nenkai2025/) \
   大阪公立大学，2025年9月17日〜19日
+- 橋本 丈瑠，塚原 隆裕，**荒木 亮**（責任著者） \
+  「局所スケール間平衡仮説に基づいた情報を保存するSGS乱流モデル」 \
+  [日本流体力学会 年会 2025](https://www2.nagare.or.jp/nenkai2025/) \
+  大阪公立大学，2025年9月17日
+- 橋本 丈瑠，**荒木 亮**（責任著者），塚原 隆裕 \
+  「局所スケール間平衡仮説に基づいた情報を保存するSGSモデル」 \
+  [第40回生研TSFDシンポジウム](https://www.iis.u-tokyo.ac.jp/~tsfd/symposium/symposium40.pdf) \
+  東京大学生産技術研究所，2025年3月4日
+- 橋本 丈瑠，**荒木 亮**（責任著者），塚原 隆裕 \
+  「情報を保存するサブグリッドスケール乱流モデル」 \
+  [日本機械学会関東学生会第64回学生員卒業研究発表講演会](https://www.jsme-kanto.jp/gakusei_64th/) \
+  埼玉大学，2025年3月3日
 - **荒木 亮**，Alberto Vela-Martín，Adrián Lozano-Durán \
   「エネルギカスケードに伴う情報の輸送とその物理機構」 \
   [日本流体力学会 年会 2024](https://www2.nagare.or.jp/nenkai2024/) \
@@ -170,6 +248,10 @@ For the full list, see my [researchmap](https://researchmap.jp/araki.ryo).
 
 #### ポスター発表
 
+- **荒木 亮** \
+  「乱流の自発的確率性と情報理論的描像」 \
+  CREST「予測数学基盤」第2回領域会議，2026年12月22日 \
+  **招待発表**
 - **荒木 亮**，橋本 丈瑠，田之上 智宏 \
   「2次元ゆらぐ乱流の情報熱力学描像と直接数値計算」 \
   「動的物質科学」キックオフシンポジウム，2026年4月28日
