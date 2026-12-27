@@ -75,7 +75,7 @@ redirect_from:
 
 |                     | 2026    | 2025     | 2024    |
 | ------------------- | ------- | -------- | ------- |
-| 合計                | ¥6,430k | ¥10,340k | ¥2,100k |
+| Total               | ¥6,430k | ¥10,340k | ¥2,100k |
 | KAKENHI Kiban (B)   | ¥1,350k | -        | -       |
 | PRESTO              | ¥5,080k | ¥8,340k  | -       |
 | KAKENHI Startup     | -       | ¥1,000k  | ¥1,100k |
@@ -83,7 +83,7 @@ redirect_from:
 
 - **4/2026-3/2029 Grant-in-Aid for Scientific Research (B)** JSPS KAKENHI, [Grant Number JP26K01129](https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-26K01129/), co-investigator (principal investigator: Prof. Kai Fukami@Tohoku University; project total direct cost: ¥14,100k)
   - Project name: Extracting causal relationships in unsteady aerodynamic flows with information-theoretic machine learning
-- **10/2025-3/2029 Exploration of New Science Using Mathematics to Predict and Control the Future (Mathematical Sciences for the Future)** JST PRESTO, [Grant Number JPMJPR25K1](https://projectdb.jst.go.jp/grant/JST-PROJECT-25143821/) (¥25,300k)
+- **10/2025-3/2029 Exploration of New Science Using Mathematics to Predict and Control the Future (Mathematical Sciences for the Future)** JST PRESTO, [Grant Number JPMJPR25K1](https://projectdb.jst.go.jp/grant/JST-PROJECT-25143821/) (¥25,720k)
   - Project name: Information-theoretic picture of turbulence and spontaneous stochasticity
 - **7/2024-3/2026 Grant-in-Aid for Research Activity Start-up** JSPS KAKENHI, [Grant Number JP24K22942](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-24K22942/) (¥2,100k)
   - Project name: "Forgetfulness" of developed turbulence and transfer of information
